@@ -1,0 +1,36 @@
+# Python字节码与缓存
+__pycache__/
+*.py[cod]
+
+# 测试和静态检查缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python虚拟环境
+.venv/
+venv/
+
+# 本地环境变量和敏感配置
+.env
+.env.*
+!.env.example
+
+# 本地数据库及其运行文件
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# 用户上传和运行时文件
+uploads/
+logs/
+
+# PyCharm本地配置
+.idea/
+
+# 本地备份文件（带时间戳，不入库）
+.backup/
